@@ -1,0 +1,10 @@
+{
+  "name": "aide",
+  "version": "0.1.0",
+  "description": "AIDE — Your personal executive assistant. Remembers who you are, what you're working on, and how you like to work.",
+  "author": {
+    "name": "Ben"
+  },
+  "keywords": ["personal-assistant", "executive-assistant", "memory", "context", "productivity"],
+  "hooks": "./hooks/hooks.json"
+}

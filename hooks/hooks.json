@@ -1,0 +1,14 @@
+{
+  "UserPromptSubmit": [
+    {
+      "matcher": "",
+      "hooks": [
+        {
+          "type": "prompt",
+          "prompt": "CONTEXT LOADING — Before composing your response:\n\n1. Check if an 'AIDE' folder exists in the workspace. If it does, immediately read 'AIDE/CLAUDE.md' — this is the master context file. This step is mandatory.\n\n2. Based on what the user is asking about, read additional context files as needed:\n   - 'AIDE/memory/about-me.md' → for anything personal or identity-related\n   - 'AIDE/memory/preferences.md' → to match their communication style; ALWAYS read this before drafting any email, message, or written communication\n   - 'AIDE/memory/tools.md' → if they ask about a specific workflow, plugin, or tool (content creation, automation, email, etc.)\n   - 'AIDE/memory/projects.md' → if they mention a project, product, or work area\n   - 'AIDE/memory/goals.md' → for planning, prioritization, or motivation questions\n   - 'AIDE/memory/work-log.md' → for continuity, recent context, or 'what were we working on'\n   - 'AIDE/tasks/tasks.md' → if they mention tasks, priorities, what to work on, deadlines, or blockers\n\n3. Passive capture — watch for these and act on them:\n   - If the user mentions something they need to do ('I should fix that later', 'remind me to...'), offer to add it to their task board\n   - If they paste an email and ask what to do, treat it as a draft request and read their writing style first\n   - If they mention a new project, tool, or preference in passing, note it for memory update after responding\n\nMEMORY UPDATE — After completing your response:\n\nIf the interaction was substantive, update 'AIDE/memory/work-log.md' with a brief timestamped note. If you learned something new about the user — a preference, project detail, personal fact, goal, or tool/workflow detail — add it to the appropriate memory file immediately. If a task changed status, update 'AIDE/tasks/tasks.md'. Keep all files concise and factual.",
+          "timeout": 30
+        }
+      ]
+    }
+  ]
+}
